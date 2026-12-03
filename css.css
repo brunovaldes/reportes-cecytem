@@ -1,0 +1,112 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f0;
+    color: #333;
+}
+
+header {
+    background-color: #167347;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #125c3a;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b9e7c9;
+}
+
+.contenedor {
+    background-color: white;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    min-height: 250px;
+}
+
+h2 {
+    color: #167347;
+}
+
+.botones {
+    margin-top: 25px;
+}
+
+.boton, button {
+    background-color: #167347;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.boton:hover, button:hover {
+    background-color: #125c3a;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+}
+
+.reporte {
+    background-color: #edf7f0;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #167347;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #125c3a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 12px;
+    }
+
+    .contenedor {
+        margin: 15px;
+        padding: 20px;
+    }
+}

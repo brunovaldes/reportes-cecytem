@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacer reporte</title>
+    <link rel="stylesheet" href="css.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Registrar un reporte</h1>
+    <p>CECyTEM Plantel Metepec</p>
+</header>
+
+<nav>
+   <a href="index.html.html">Inicio</a>
+    <a href="reporte.html">Hacer reporte</a>
+    <a href="consultar.html">Consultar reportes</a>
+    <a href="consejos.html">Consejos</a>
+</nav>
+
+<main class="contenedor">
+    <h2>Formulario de reporte</h2>
+
+    <form id="formularioReporte">
+
+        <label>Salón o grupo:</label>
+        <input type="text" id="salon" required>
+
+        <label>¿Qué objeto está dañado?</label>
+        <select id="objeto" required>
+            <option value="">Selecciona una opción</option>
+            <option>Silla</option>
+            <option>Mesa</option>
+            <option>Pizarrón</option>
+            <option>Puerta</option>
+            <option>Ventana</option>
+            <option>Otro</option>
+        </select>
+
+        <label>Tipo de problema:</label>
+        <select id="problema" required>
+            <option value="">Selecciona una opción</option>
+            <option>Está roto</option>
+            <option>Le falta una pieza</option>
+            <option>Está flojo</option>
+            <option>Está en mal estado</option>
+            <option>Otro</option>
+        </select>
+
+        <label>Descripción del problema:</label>
+        <textarea id="descripcion" required></textarea>
+
+        <button type="submit">Enviar reporte</button>
+
+    </form>
+
+    <p id="mensaje"></p>
+</main>
+
+<footer>
+    <p>CECyTEM Plantel Metepec</p>
+</footer>
+
+</body>
+</html>
